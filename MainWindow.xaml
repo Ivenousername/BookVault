@@ -6,40 +6,6 @@
         xmlns:local="clr-namespace:BookVault"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-	<Grid Margin="10">
-		<Grid.RowDefinitions>
-			<RowDefinition Height="Auto" />
-			<RowDefinition Height="*" />
-		</Grid.RowDefinitions>
-		<StackPanel Orientation="Horizontal" Grid.Row="0" Margin="0,0,0,8">
-			<TextBox x:Name="SearchTextBox" Width="400" Height="28" VerticalAlignment="Center"/>
-			<Button x:Name="SearchButton" Content="Search" Width="100" Height="28" Margin="8,0,0,0" Click="SearchButton_Click" />
-		</StackPanel>
-
-		<Grid Grid.Row="1">
-			<Grid.ColumnDefinitions>
-				<ColumnDefinition Width="1.5*" />
-				<ColumnDefinition Width="1.5*" />
-				<ColumnDefinition Width="2*" />
-			</Grid.ColumnDefinitions>
-
-			<Grid Grid.Column="0">
-				<Grid.RowDefinitions>
-					<RowDefinition Height="Auto" />
-					<RowDefinition Height="*" />
-				</Grid.RowDefinitions>
-				<TextBlock Text="Search Results" FontWeight="Bold" Grid.Row="0" Margin="0,0,0,8" />
-				<ListBox x:Name="ResultsListBox" Grid.Row="1" DisplayMemberPath="title" SelectionChanged="ResultsListBox_SelectionChanged" />
-			</Grid>
-
-			<Grid Grid.Column="1">
-				<Grid.RowDefinitions>
-					<RowDefinition Height="Auto" />
-					<RowDefinition Height="*" />
-				</Grid.RowDefinitions>
-				<TextBlock Text="Saved Books" FontWeight="Bold" Grid.Row="0" Margin="0,0,0,8" />
-				<ListBox x:Name="SavedBooksListBox" Grid.Row="1" DisplayMemberPath="Title" SelectionChanged="SavedBooksListBox_SelectionChanged" />
-			</Grid>
 
 			<ScrollViewer Grid.Column="2">
 				<StackPanel Margin="10">
@@ -53,5 +19,5 @@
 				</StackPanel>
 			</ScrollViewer>
 		</Grid>
-	</Grid>
+    </Grid>
 </Window>
